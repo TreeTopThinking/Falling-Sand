@@ -1,0 +1,12 @@
+{
+	"files.exclude": {
+		"**/.git": true,
+		"**/.svn": true,
+		"**/.hg": true,
+		"**/CVS": true,
+		"**/.DS_Store": true,
+		"**/*.o": true,
+		"**/*.exe": true,
+	},
+	"C_Cpp.default.compilerPath": "c:\\raylib\\w64devkit\\bin\\x86_64-w64-mingw32-g++.exe"
+}
